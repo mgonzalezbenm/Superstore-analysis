@@ -20,10 +20,33 @@ El proyecto ha sido desarrollado íntegramente en Google Sheets, incluyendo la l
 
 ## 📂 Estructura del Proyecto
 
+El proyecto se organiza de la siguiente manera:
+
+- **data/** Superstore.csv → Contiene el dataset original utilizado para el análisis  
+- **README.md** → Documento explicativo del proyecto  
+- **Google Sheets (dashboard)** → Archivo principal donde se realiza la limpieza, análisis y visualización de datos  
+
+Esta estructura permite separar claramente los datos, el análisis y la documentación.
+
+---
 
 📎 Acceso al dashboard:
 
-👉 [https://docs.google.com/spreadsheets/d/1A01s85cYRIMGyxscrNNnoIcxT78a7L2Rul5yllZcBtY/edit?usp=sharing](https://docs.google.com/spreadsheets/d/1A01s85cYRIMGyxscrNNnoIcxT78a7L2Rul5yllZcBtY/edit?usp=sharing)
+👉 https://docs.google.com/spreadsheets/d/1A01s85cYRIMGyxscrNNnoIcxT78a7L2Rul5yllZcBtY/edit?usp=sharing
+
+---
+
+## 📊 Fuente de los datos
+
+El dataset utilizado ha sido obtenido de Kaggle:
+
+👉 https://www.kaggle.com/datasets/vivek468/superstore-dataset-final?resource=download
+
+Descarga directa:
+
+👉  https://www.kaggle.com/api/v1/datasets/download/vivek468/superstore-dataset-final  
+
+Este dataset contiene información sobre pedidos, clientes, productos, ventas, descuentos y beneficios.
 
 ---
 
@@ -94,7 +117,7 @@ Las ventas se concentran en:
 - Phones  
 - Storage  
 
-Sin embargo, algunas subcategorías como **Tables generan pérdidas**, lo que indica problemas de rentabilidad.
+Sin embargo, algunas subcategorías como **Tables y bookcases generan pérdidas**, lo que indica problemas de rentabilidad.
 
 ---
 
